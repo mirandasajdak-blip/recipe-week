@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Recipe Week</title>
+<title>Roommate Recipes</title>
 <style>
-:root { --bg:#e8edf4; --card-bg:#fff; --line:#c7d2e0; --ink:#1a2130; --ink-soft:#5a6478; --mustard:#dbe3ee; --danger:#b03a2e; --primary:#2c4869; --primary-hover:#223a56; }
+:root { --bg:#faf6ee; --card-bg:#fff; --line:#e5dec9; --ink:#2b261f; --ink-soft:#70675b; --mustard:#f1ebd9; --danger:#b03a2e; --primary:#8a6f44; --primary-hover:#735c36; }
 body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; margin:0; padding:20px; line-height:1.5; }
 #dd-root { max-width:1000px; margin:0 auto; }
 .dd-header { display:flex; justify-content:space-between; align-items:flex-start; border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:16px; flex-wrap:wrap; gap:16px; }
@@ -33,7 +33,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
 .dd-tag { background:var(--mustard); padding:2px 6px; border-radius:4px; color:var(--ink); }
 .dd-badge-try { background:#f5eccd; color:#614d0b; }
 .dd-badge-warn { background:#f9dcd9; color:#611b15; }
-.dd-badge-leftover { background:#f3e2d9; color:#8a4a34; }
+.dd-badge-leftover { background:#dfeee0; color:#2f5233; }
 .ingr-preview { font-size:13px; color:var(--ink-soft); border-top:1px solid var(--line); padding-top:8px; }
 .dd-empty { text-align:center; padding:40px; color:var(--ink-soft); border:1px dashed var(--line); border-radius:8px; grid-column:1/-1; }
 .dd-empty .display { font-size:18px; color:var(--ink); margin-bottom:8px; }
@@ -79,7 +79,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
 .shop-add-row input { flex:1; font-size:16px; padding:14px; border:1px solid var(--line); border-radius:8px; }
 .shop-list { display:flex; flex-direction:column; gap:10px; }
 .shop-row { display:flex; align-items:center; gap:16px; padding:18px 16px; background:var(--card-bg); border:1px solid var(--line); border-radius:10px; cursor:pointer; font-size:17px; }
-.shop-row.checked { background:#e2e6ec; color:var(--ink-soft); text-decoration:line-through; }
+.shop-row.checked { background:#f2ede1; color:var(--ink-soft); text-decoration:line-through; }
 .shop-row .shop-box { width:28px; height:28px; border:2px solid var(--primary); border-radius:6px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:16px; color:#fff; }
 .shop-row.checked .shop-box { background:var(--primary); }
 .shop-row .shop-from { font-size:12px; color:var(--ink-soft); margin-left:auto; padding-left:8px; }
@@ -113,8 +113,8 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
 }
 
 /* Shared visual system — existing meal-slot layout intentionally unchanged. */
-:root {--shadow:none;--radius:14px;--accent:#7892ac;--muted: #e7edf4;--surface: #f8fafc;}
-*{box-sizing:border-box} input[type="checkbox"]{accent-color:var(--primary)} .dd-chip,.dd-tab{cursor:pointer} body{background:var(--bg);padding:28px 24px 40px;font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased} #dd-root{max-width:1200px} button,input,select,textarea{font:inherit} button{touch-action:manipulation} button:focus-visible,.dd-card:focus-visible,.dd-tab:focus-visible,.dd-chip:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px} button:disabled{opacity:.55;cursor:not-allowed} .dd-icon{width:19px;height:19px;display:inline-block;flex-shrink:0;vertical-align:middle} .dd-header{display:block;border-bottom:0;padding:0;margin-bottom:20px} .brand{display:flex;align-items:center;gap:13px;margin-bottom:19px}   .dd-header h1{font-size:28px;letter-spacing:-.8px;font-weight:750;line-height:1.2;margin:0 0 4px} .dd-header .sub{font-size:13px} .dd-tabs{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:6px;gap:5px;box-shadow:var(--shadow)} .dd-tab{display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;font-weight:600;color:var(--ink-soft);padding:10px 15px;background:transparent;white-space:nowrap} .dd-tab:hover{background:var(--muted)} .dd-tab.active{background:var(--primary);color:#fff} #dd-shopping-mode-btn{margin-left:auto;background:#234f7b!important;color:#fff!important;border:0!important} .dd-shared-note{font-size:12px} .dd-btn{border-radius:9px;min-height:38px;font-weight:650;letter-spacing:-.1px} .dd-btn.secondary{background:var(--card-bg)} .dd-btn.danger{background:var(--card-bg)} .dd-btn .dd-icon{width:16px;height:16px;margin-right:4px} .dd-search{border-radius:10px;min-height:44px;padding:10px 14px} .dd-toolbar{gap:10px;margin-bottom:13px} .dd-chip{font-weight:550;padding:6px 12px;font-size:13px;min-height:32px;display:inline-flex;align-items:center;gap:5px} .dd-chip .dd-icon{width:15px;height:15px} .dd-grid{gap:14px;margin-top:18px} .dd-card{border-radius:var(--radius);box-shadow:var(--shadow);padding:17px;transition:border-color .15s,box-shadow .15s} .dd-card:hover{border-color:var(--accent);box-shadow:0 2px 5px rgba(25,35,45,.055)} .recipe-card{display:flex;flex-direction:column;gap:9px;min-height:200px} .recipe-card h3{padding:0;font-size:18px;line-height:1.35;letter-spacing:-.3px;margin:0;overflow-wrap:anywhere} .recipe-top{display:flex;align-items:center;justify-content:space-between}      .dd-favorite{border:0;background:transparent;color:var(--ink-soft);width:40px;height:40px;display:grid;place-items:center;border-radius:10px;cursor:pointer} .dd-favorite:hover{background:var(--muted)} .dd-favorite.on{color:#a74747} .dd-favorite.on svg{fill:currentColor} .recipe-card .meta{margin:0;align-items:center;gap:6px 9px;font-size:12px} .recipe-card .meta .dd-icon{width:14px;height:14px} .dd-tag{border-radius:5px;padding:3px 7px;font-weight:550} .recipe-card .ingr-preview{border:0;padding:0;margin-bottom:4px;font-size:13px;overflow-wrap:anywhere} .recipe-actions{border-top:1px solid var(--line);padding-top:10px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px} .recipe-status{font-size:12px;color:var(--ink-soft);font-weight:550} .recipe-card .dd-check{position:static;width:auto;height:auto;min-height:36px;padding:7px 10px;gap:5px;border-radius:8px;font-size:12px;font-weight:650;white-space:nowrap;color:var(--primary)} .recipe-card .dd-check.on{background:var(--muted);color:var(--primary);border-color:var(--accent)} .recipe-card .dd-check .dd-icon{width:15px;height:15px} .dd-slot,.dd-shared-panel{border-radius:var(--radius);box-shadow:var(--shadow)} .dd-slot h4{letter-spacing:-.2px} .dd-modal{background:var(--surface);border-radius:18px;box-shadow:0 8px 28px #0002} .dd-modal h2{letter-spacing:-.5px;padding-right:26px;margin-top:0} .dd-modal-back{background:rgba(15,23,35,.5)} .dd-field label{letter-spacing:.45px} .dd-modal .dd-close{width:36px;height:36px;display:grid;place-items:center;border-radius:9px} .dd-close:hover{background:var(--muted)} .dd-empty{border-radius:var(--radius);background:var(--surface)} .dd-glist-cat{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:6px 16px 12px;box-shadow:var(--shadow)} .dd-glist-cat h3{margin:12px 0 5px;font-size:15px;letter-spacing:-.2px} .dd-glist-item{padding:10px 0} .dd-glist-item+.dd-glist-item{border-top:1px solid var(--muted)} .dd-glist-check{border-radius:6px} .shop-header{gap:12px;flex-wrap:wrap} .shop-header h1{display:flex;align-items:center;gap:9px;font-size:24px;letter-spacing:-.5px} .shop-progress{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:0 0 16px;box-shadow:var(--shadow)} .progress-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:var(--ink-soft);font-size:13px;margin-bottom:10px} .progress-label strong{font-size:25px;line-height:1.15;color:var(--primary);letter-spacing:-.7px} .progress-label strong span{font-size:14px;letter-spacing:0} .progress-track{height:7px;background:var(--muted);border-radius:20px;overflow:hidden} .progress-track>div{height:100%;background:var(--primary);border-radius:20px;transition:width .2s} .shop-add-row input{min-width:0;border-radius:10px;background:var(--card-bg);color:var(--ink)} .shop-view-switch{display:flex;gap:4px;background:var(--muted);border-radius:10px;padding:4px;margin-bottom:16px} .shop-view-switch button{flex:1;border:0;border-radius:7px;background:transparent;color:var(--ink-soft);padding:9px 12px;font-weight:600;cursor:pointer} .shop-view-switch button.active{background:var(--card-bg);color:var(--primary);box-shadow:var(--shadow)} .shop-list{gap:16px} .shop-group{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)} .shop-group h2{font-size:12px;letter-spacing:.65px;text-transform:uppercase;color:var(--primary);margin:0;padding:12px 16px;background:var(--muted);display:flex;justify-content:space-between;align-items:center} .shop-row{width:100%;text-align:left;color:var(--ink);border:0;border-radius:0;gap:12px;font-size:16px;padding:15px 16px;min-height:58px;white-space:normal} .shop-row+.shop-row{border-top:1px solid var(--muted)} .shop-box{border-radius:7px;width:25px;height:25px;flex-shrink:0} .shop-text{display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere} .shop-row .shop-from{padding:0;margin:0;line-height:1.25;font-size:12px} .shop-purchased{border:1px solid var(--line);background:var(--card-bg);border-radius:var(--radius);overflow:hidden} .shop-purchased summary{cursor:pointer;padding:14px 16px;font-weight:650;color:var(--ink-soft)} .shop-purchased .shop-group{border:0;border-radius:0;box-shadow:none} .shop-row.checked{background:var(--surface)} .shop-row.checked .shop-box svg{width:18px;height:18px}
+:root {--shadow:none;--radius:14px;--accent:#a68b62;--muted: #f0eadc;--surface: #fffcf6;}
+*{box-sizing:border-box} input[type="checkbox"]{accent-color:var(--primary)} .dd-chip,.dd-tab{cursor:pointer} body{background:var(--bg);padding:28px 24px 40px;font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased} #dd-root{max-width:1200px} button,input,select,textarea{font:inherit} button{touch-action:manipulation} button:focus-visible,.dd-card:focus-visible,.dd-tab:focus-visible,.dd-chip:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px} button:disabled{opacity:.55;cursor:not-allowed} .dd-icon{width:19px;height:19px;display:inline-block;flex-shrink:0;vertical-align:middle} .dd-header{display:block;border-bottom:0;padding:0;margin-bottom:20px} .brand{display:flex;align-items:center;gap:13px;margin-bottom:19px}   .dd-header h1{font-size:28px;letter-spacing:-.8px;font-weight:750;line-height:1.2;margin:0 0 4px} .dd-header .sub{font-size:13px} .dd-tabs{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:6px;gap:5px;box-shadow:var(--shadow)} .dd-tab{display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:9px;font-weight:600;color:var(--ink-soft);padding:10px 15px;background:transparent;white-space:nowrap} .dd-tab:hover{background:var(--muted)} .dd-tab.active{background:var(--primary);color:#fff} #dd-shopping-mode-btn{margin-left:auto;background:#2f5233!important;color:#fff!important;border:0!important} .dd-shared-note{font-size:12px} .dd-btn{border-radius:9px;min-height:38px;font-weight:650;letter-spacing:-.1px} .dd-btn.secondary{background:var(--card-bg)} .dd-btn.danger{background:var(--card-bg)} .dd-btn .dd-icon{width:16px;height:16px;margin-right:4px} .dd-search{border-radius:10px;min-height:44px;padding:10px 14px} .dd-toolbar{gap:10px;margin-bottom:13px} .dd-chip{font-weight:550;padding:6px 12px;font-size:13px;min-height:32px;display:inline-flex;align-items:center;gap:5px} .dd-chip .dd-icon{width:15px;height:15px} .dd-grid{gap:14px;margin-top:18px} .dd-card{border-radius:var(--radius);box-shadow:var(--shadow);padding:17px;transition:border-color .15s,box-shadow .15s} .dd-card:hover{border-color:var(--accent);box-shadow:0 2px 5px rgba(25,35,45,.055)} .recipe-card{display:flex;flex-direction:column;gap:9px;min-height:200px} .recipe-card h3{padding:0;font-size:18px;line-height:1.35;letter-spacing:-.3px;margin:0;overflow-wrap:anywhere} .recipe-top{display:flex;align-items:center;justify-content:space-between}      .dd-favorite{border:0;background:transparent;color:var(--ink-soft);width:40px;height:40px;display:grid;place-items:center;border-radius:10px;cursor:pointer} .dd-favorite:hover{background:var(--muted)} .dd-favorite.on{color:#a74747} .dd-favorite.on svg{fill:currentColor} .recipe-card .meta{margin:0;align-items:center;gap:6px 9px;font-size:12px} .recipe-card .meta .dd-icon{width:14px;height:14px} .dd-tag{border-radius:5px;padding:3px 7px;font-weight:550} .recipe-card .ingr-preview{border:0;padding:0;margin-bottom:4px;font-size:13px;overflow-wrap:anywhere} .recipe-actions{border-top:1px solid var(--line);padding-top:10px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px} .recipe-status{font-size:12px;color:var(--ink-soft);font-weight:550} .recipe-card .dd-check{position:static;width:auto;height:auto;min-height:36px;padding:7px 10px;gap:5px;border-radius:8px;font-size:12px;font-weight:650;white-space:nowrap;color:var(--primary)} .recipe-card .dd-check.on{background:var(--muted);color:var(--primary);border-color:var(--accent)} .recipe-card .dd-check .dd-icon{width:15px;height:15px} .dd-slot,.dd-shared-panel{border-radius:var(--radius);box-shadow:var(--shadow)} .dd-slot h4{letter-spacing:-.2px} .dd-modal{background:var(--surface);border-radius:18px;box-shadow:0 8px 28px #0002} .dd-modal h2{letter-spacing:-.5px;padding-right:26px;margin-top:0} .dd-modal-back{background:rgba(15,23,35,.5)} .dd-field label{letter-spacing:.45px} .dd-modal .dd-close{width:36px;height:36px;display:grid;place-items:center;border-radius:9px} .dd-close:hover{background:var(--muted)} .dd-empty{border-radius:var(--radius);background:var(--surface)} .dd-glist-cat{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:6px 16px 12px;box-shadow:var(--shadow)} .dd-glist-cat h3{margin:12px 0 5px;font-size:15px;letter-spacing:-.2px} .dd-glist-item{padding:10px 0} .dd-glist-item+.dd-glist-item{border-top:1px solid var(--muted)} .dd-glist-check{border-radius:6px} .shop-header{gap:12px;flex-wrap:wrap} .shop-header h1{display:flex;align-items:center;gap:9px;font-size:24px;letter-spacing:-.5px} .shop-progress{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:0 0 16px;box-shadow:var(--shadow)} .progress-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:var(--ink-soft);font-size:13px;margin-bottom:10px} .progress-label strong{font-size:25px;line-height:1.15;color:var(--primary);letter-spacing:-.7px} .progress-label strong span{font-size:14px;letter-spacing:0} .progress-track{height:7px;background:var(--muted);border-radius:20px;overflow:hidden} .progress-track>div{height:100%;background:var(--primary);border-radius:20px;transition:width .2s} .shop-add-row input{min-width:0;border-radius:10px;background:var(--card-bg);color:var(--ink)} .shop-view-switch{display:flex;gap:4px;background:var(--muted);border-radius:10px;padding:4px;margin-bottom:16px} .shop-view-switch button{flex:1;border:0;border-radius:7px;background:transparent;color:var(--ink-soft);padding:9px 12px;font-weight:600;cursor:pointer} .shop-view-switch button.active{background:var(--card-bg);color:var(--primary);box-shadow:var(--shadow)} .shop-list{gap:16px} .shop-group{background:var(--card-bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)} .shop-group h2{font-size:12px;letter-spacing:.65px;text-transform:uppercase;color:var(--primary);margin:0;padding:12px 16px;background:var(--muted);display:flex;justify-content:space-between;align-items:center} .shop-row{width:100%;text-align:left;color:var(--ink);border:0;border-radius:0;gap:12px;font-size:16px;padding:15px 16px;min-height:58px;white-space:normal} .shop-row+.shop-row{border-top:1px solid var(--muted)} .shop-box{border-radius:7px;width:25px;height:25px;flex-shrink:0} .shop-text{display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere} .shop-row .shop-from{padding:0;margin:0;line-height:1.25;font-size:12px} .shop-purchased{border:1px solid var(--line);background:var(--card-bg);border-radius:var(--radius);overflow:hidden} .shop-purchased summary{cursor:pointer;padding:14px 16px;font-weight:650;color:var(--ink-soft)} .shop-purchased .shop-group{border:0;border-radius:0;box-shadow:none} .shop-row.checked{background:var(--surface)} .shop-row.checked .shop-box svg{width:18px;height:18px}
 @media(max-width:640px){body{padding:15px 12px 108px} body.shopping-active{padding-bottom:22px} .dd-header{margin-bottom:18px} .brand{gap:10px;margin-bottom:8px}  .dd-header h1{font-size:23px} .dd-header .sub{font-size:11px} .dd-tabs{position:fixed;z-index:900;bottom:0;left:0;right:0;width:100%;border-radius:16px 16px 0 0;padding:6px 3px calc(7px + env(safe-area-inset-bottom));display:flex;flex-wrap:nowrap;gap:0;box-shadow:none} .dd-tab{flex:1;min-width:0;flex-direction:column;gap:3px;padding:7px 2px;font-size:10px;line-height:1.2;white-space:normal;text-align:center} .dd-tab .dd-icon{width:21px;height:21px} #dd-shopping-mode-btn{margin-left:0} .dd-toolbar .dd-btn{font-size:13px} .dd-search{width:100%;min-width:0} .recipe-card{padding:15px;min-height:185px} .recipe-card .dd-check{min-height:42px} .dd-favorite{width:44px;height:44px} .dd-modal-back{padding:8px} .dd-modal{max-height:calc(100dvh - 16px);padding:18px 14px} .dd-ingr-row input,.dd-ingr-row select{width:100%;min-width:0} .dd-modal-actions .dd-btn{min-height:44px} .shop-row{font-size:16px;padding:15px 13px;min-height:60px} .shop-header h1{font-size:22px} .shop-header .dd-btn{min-height:40px;font-size:12px} .shop-add-row input{padding:12px 10px} .progress-label{font-size:12px} .dd-glist-cat{padding:6px 12px 10px} .dd-glist-item .from{display:block;margin:3px 0 0} }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
@@ -124,7 +124,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
 .recipe-top { gap:8px; align-items:flex-start; }
 .recipe-top h3 { flex:1; min-width:0; padding-top:5px; }
 .recipe-top .dd-favorite { flex-shrink:0; margin:-5px -5px 0 0; }
-#dd-shopping-mode-btn:hover { background:#193c60!important; }
+#dd-shopping-mode-btn:hover { background:#26452a!important; }
 @media(max-width:640px) {
   .recipe-card { min-height:142px; }
   #dd-shopping-mode-btn { margin:0 2px; border-radius:9px; }
@@ -148,12 +148,12 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   import { getFirestore, collection, doc, getDoc, getDocs, setDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js";
 (function(){
   const firebaseConfig = {
-    apiKey: "AIzaSyDcjnv5O2vcN5nZNHruZSrEkcMED_Ho2ic",
-    authDomain: "recipe-week.firebaseapp.com",
-    projectId: "recipe-week",
-    storageBucket: "recipe-week.firebasestorage.app",
-    messagingSenderId: "468938759592",
-    appId: "1:468938759592:web:6a716fa43b761f726b919d"
+    apiKey: "AIzaSyDkfa5TCgI21x1N-lFB_WTvN9--DN4rMMM",
+    authDomain: "roommate-recipes.firebaseapp.com",
+    projectId: "roommate-recipes",
+    storageBucket: "roommate-recipes.firebasestorage.app",
+    messagingSenderId: "882370993619",
+    appId: "1:882370993619:web:7a60824700c6d0603b6326"
   };
   const firebaseApp = initializeApp(firebaseConfig);
   const db = getFirestore(firebaseApp);
@@ -196,7 +196,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   ];
 
   let state = {
-    recipes: [], thisWeek: [], bakingWeek: [], tab: 'recipes', mode: 'app', search: '', bakingSearch: '', bakingCategoryFilter: null,
+    recipes: [], thisWeek: [], tab: 'recipes', mode: 'app', search: '',
     proteinFilter: null, bucketFilter: null, checkedGrocery: {}, extraGrocery: [], clearedGroceryRecipes: [],
     staples: ["salt","black pepper","olive oil","vegetable oil","butter","garlic powder","onion powder","cooking spray","flour","sugar"],
     staplesActive: {},
@@ -204,7 +204,65 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     tryChance: 1, weekSize: 5, loadError: false, loadErrorDetail: null, loadErrorCode: null, loaded: false
   };
 
-  const SEED = [];
+  const SEED = [
+    {name:"Red Sauce", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Pasta e Fagioli", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Fettuccine Alfredo", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Fresh Pesto Pasta", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Mac and Cheese", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Cacio e Pepe", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Lasagna", protein:"Beef", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Baked Ziti", protein:"Beef", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Italian Sausage Pasta", protein:"Pork", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Spaghetti and Meatballs", protein:"Beef", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Stanley Tucci Pasta", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Tacos", protein:"Chicken", cuisine:"Mexican", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Pork Tacos", protein:"Pork", cuisine:"Mexican", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Enchiladas", protein:"Chicken", cuisine:"Mexican", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Tikka Masala", protein:"Chicken", cuisine:"Indian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Beef Stew", protein:"Beef", cuisine:"American", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chili", protein:"Beef", cuisine:"American", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Swedish Meatballs", protein:"Beef", cuisine:"Swedish", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Pork Tenderloin with Potatoes & Veggie", protein:"Pork", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Meatloaf", protein:"Beef", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Parmesan", protein:"Chicken", cuisine:"Italian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Pizza Night", protein:"Other", cuisine:"Italian", servings:3, bucket:"rotation", ingredients:[], notes:"Always exactly 3 — no leftovers."},
+    {name:"Chicken Pot Pie", protein:"Chicken", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Cacciatore", protein:"Chicken", cuisine:"Italian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken and Dumplings", protein:"Chicken", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Piccata", protein:"Chicken", cuisine:"Italian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Marsala", protein:"Chicken", cuisine:"Italian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Paprikash", protein:"Chicken", cuisine:"Hungarian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Goulash", protein:"Beef", cuisine:"Hungarian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Honey Sriracha Chicken", protein:"Chicken", cuisine:"Asian-inspired", servings:3, bucket:"rotation", ingredients:[], notes:"Always exactly 3 — no leftovers."},
+    {name:"Pulled Pork Sandwiches", protein:"Pork", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Italian Sausage Sandwiches", protein:"Pork", cuisine:"Italian", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Sloppy Joes", protein:"Beef", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Grilled Cheese & Tomato Soup", protein:"Vegetarian", cuisine:"American", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Hot Dogs", protein:"Other", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Hamburgers", protein:"Beef", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken (Grilled) w/ Various Seasonings", protein:"Chicken", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Bratwurst and Sauerkraut", protein:"Pork", cuisine:"German", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Gyros", protein:"Other", cuisine:"Greek", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Minestrone Soup", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Escarole Soup", protein:"Vegetarian", cuisine:"Italian", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Noodle Soup", protein:"Chicken", cuisine:"American", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"French Onion Soup", protein:"Vegetarian", cuisine:"French", servings:6, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Salad Night", protein:"Vegetarian", cuisine:"American", servings:3, bucket:"rotation", ingredients:[], notes:""},
+    {name:"Chicken Teriyaki Bowls", protein:"Chicken", cuisine:"Japanese", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Korean-Inspired Beef Bowls", protein:"Beef", cuisine:"Korean", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Meatball Subs", protein:"Beef", cuisine:"Italian", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Cuban Mojo Pork", protein:"Pork", cuisine:"Cuban", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Thai Curry (Red or Green)", protein:"Chicken", cuisine:"Thai", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Coq au Vin", protein:"Chicken", cuisine:"French", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Beef Bourguignon", protein:"Beef", cuisine:"French", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Picadillo", protein:"Beef", cuisine:"Cuban", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Butter Chicken", protein:"Chicken", cuisine:"Indian", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"French Dip Sandwiches", protein:"Beef", cuisine:"American", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Calzones", protein:"Other", cuisine:"Italian", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Chicken Cordon Bleu", protein:"Chicken", cuisine:"French", servings:3, bucket:"tryList", ingredients:[], notes:""},
+    {name:"Cottage Pie (Shepherd's Pie with Beef)", protein:"Beef", cuisine:"British", servings:3, bucket:"tryList", ingredients:[], notes:""}
+  ];
 
   function uid(){ return 'r' + Math.random().toString(36).slice(2,10); }
 
@@ -222,27 +280,20 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     if(!r) return r;
     if(!r.ingredients || !Array.isArray(r.ingredients)) r.ingredients = [];
     r.name = r.name || "Unnamed Recipe";
-    r.kind = r.kind || "dinner";
-    if(r.recipeText === undefined) r.recipeText = '';
-    if(r.kind === 'baking'){
-      r.category = r.category || 'Other';
-      if(r.yieldText === undefined) r.yieldText = '';
-      if(r.ovenTemp === undefined) r.ovenTemp = null;
-    } else {
-      r.protein = r.protein || "Other";
-      r.bucket = r.bucket || "rotation";
-      if(r.surpriseEligible === undefined) r.surpriseEligible = true;
-      if(r.makesLeftovers === undefined) r.makesLeftovers = (r.servings||0) > 4;
-    }
+    r.protein = r.protein || "Other";
+    r.bucket = r.bucket || "rotation";
+    if(r.surpriseEligible === undefined) r.surpriseEligible = true;
+    if(r.makesLeftovers === undefined) r.makesLeftovers = (r.servings||0) > 4;
     if(r.prepMinutes === undefined) r.prepMinutes = null;
     if(r.cookMinutes === undefined) r.cookMinutes = null;
+    if(r.recipeText === undefined) r.recipeText = '';
     return r;
   }
 
   let writeQueue = Promise.resolve();
   function enqueueWrite(fn){
     const result = writeQueue.then(fn);
-    writeQueue = result.catch(() => {});
+    writeQueue = result.catch(() => {}); // don't let one failed write block the rest of the queue
     return result;
   }
 
@@ -292,7 +343,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     const planned = new Set(plannedGroceryRecipeIds());
     state.clearedGroceryRecipes = state.clearedGroceryRecipes.filter(id => planned.has(id));
     const payload = {
-      this_week: state.thisWeek, baking_week: state.bakingWeek, checked_grocery: state.checkedGrocery,
+      this_week: state.thisWeek, checked_grocery: state.checkedGrocery,
       extra_grocery: state.extraGrocery, cleared_grocery_recipes: state.clearedGroceryRecipes.slice(), try_chance: state.tryChance, week_size: state.weekSize,
       staples: state.staples, staples_active: state.staplesActive, tap_opens_view: state.tapOpensView,
       updated_at: new Date().toISOString()
@@ -323,12 +374,11 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       }
       const metaSnap = await getDoc(doc(db, 'app_meta', 'main'));
       if(!metaSnap.exists()){
-        state.thisWeek = []; state.bakingWeek = []; state.checkedGrocery = {}; state.extraGrocery = []; state.tryChance = 1; state.weekSize = 5;
+        state.thisWeek = []; state.checkedGrocery = {}; state.extraGrocery = []; state.tryChance = 1; state.weekSize = 5;
         await saveMeta();
       } else {
         const metaRow = metaSnap.data();
         state.thisWeek = metaRow.this_week || [];
-        state.bakingWeek = metaRow.baking_week || [];
         state.checkedGrocery = metaRow.checked_grocery || {};
         state.extraGrocery = metaRow.extra_grocery || [];
         state.clearedGroceryRecipes = Array.isArray(metaRow.cleared_grocery_recipes) ? metaRow.cleared_grocery_recipes.filter(id => plannedGroceryRecipeIds().includes(id)) : [];
@@ -383,22 +433,12 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   }
 
   function filteredRecipes(){
-    let list = state.recipes.filter(r => (r.kind||'dinner') === 'dinner');
+    let list = state.recipes;
     if(state.bucketFilter){ list = list.filter(r => state.bucketFilter==='favorites'?!!r.favorite:(r.bucket||'rotation') === state.bucketFilter); }
     if(state.proteinFilter){ list = list.filter(r => r.protein === state.proteinFilter); }
     if(state.search.trim()){
       const q = state.search.trim().toLowerCase();
       list = list.filter(r => (r.name||'').toLowerCase().includes(q) || (r.cuisine||'').toLowerCase().includes(q) || (r.ingredients||[]).some(i => i.name && i.name.toLowerCase().includes(q)));
-    }
-    return list.slice().sort((a,b)=> (a.name||'').localeCompare(b.name||''));
-  }
-
-  function filteredBaking(){
-    let list = state.recipes.filter(r => r.kind === 'baking');
-    if(state.bakingCategoryFilter){ list = list.filter(r => state.bakingCategoryFilter==='favorites'?!!r.favorite:r.category === state.bakingCategoryFilter); }
-    if(state.bakingSearch.trim()){
-      const q = state.bakingSearch.trim().toLowerCase();
-      list = list.filter(r => (r.name||'').toLowerCase().includes(q) || (r.ingredients||[]).some(i => i.name && i.name.toLowerCase().includes(q)));
     }
     return list.slice().sort((a,b)=> (a.name||'').localeCompare(b.name||''));
   }
@@ -410,7 +450,17 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   function bindFavorites(grid,rerender){grid.querySelectorAll('.dd-favorite').forEach(el=>el.addEventListener('click',async ev=>{ev.stopPropagation();const r=getRecipe(el.dataset.id);if(!r)return;el.disabled=true;const previous=r.favorite;r.favorite=!r.favorite;const ok=await saveRecipeRow(r);if(!ok)r.favorite=previous;rerender();}));}
   function readShopView(){try{return localStorage.getItem('recipe-shopping-view')==='category'?'category':'flat';}catch(e){return 'flat';}}
   let shoppingView=readShopView(), purchasedOpen=false;
-  function groceryRows(groups){const rows=[];Object.entries(groups).forEach(([cat,items])=>Object.values(items).forEach(item=>{const key=cat+'|'+item.name+'|'+item.unit;if(item.isStaple&&!state.staplesActive[key])return;const amount=formatAmount(item.amount);const qty=(item.unit==='count'?amount:`${amount} ${item.unit}`).trim();rows.push({type:'recipe',category:cat,key,label:qty?`${item.name} (${qty})`:item.name,sortName:item.name,from:item.from.join(' & '),checked:!!state.checkedGrocery[key]});}));state.extraGrocery.forEach(item=>rows.push({type:'extra',category:guessCategory(item.name),key:item.id,label:item.name,sortName:item.name,from:'',checked:!!item.checked}));return rows.sort((a,b)=>a.sortName.localeCompare(b.sortName,undefined,{sensitivity:'base'}));}
+  function groceryRows(groups){
+    const rows=[];
+    Object.entries(groups).forEach(([cat,items])=>Object.values(items).forEach(item=>{
+      const key=groceryItemKey(cat,item);
+      if(item.isStaple&&!groceryFlag(state.staplesActive,cat,item,false))return;
+      const qty=shoppingQuantity(item);
+      rows.push({type:'recipe',category:cat,key,label:qty?`${item.name} (${qty})`:item.name,sortName:item.name,from:item.from.join(' & '),checked:groceryFlag(state.checkedGrocery,cat,item,true)});
+    }));
+    state.extraGrocery.forEach(item=>rows.push({type:'extra',category:guessCategory(item.name),key:item.id,label:item.name,sortName:item.name,from:'',checked:!!item.checked}));
+    return rows.sort((a,b)=>a.sortName.localeCompare(b.sortName,undefined,{sensitivity:'base'}));
+  }
   function shoppingProgress(rows){const done=rows.filter(r=>r.checked).length,total=rows.length;return `<div class="shop-progress"><div class="progress-label"><strong>${total-done} <span>${total-done===1?'item':'items'} left</span></strong><span>${done} of ${total} purchased</span></div><div class="progress-track" role="progressbar" aria-label="Shopping progress" aria-valuemin="0" aria-valuemax="${total||1}" aria-valuenow="${done}"><div style="width:${total?done/total*100:0}%"></div></div></div>`;}
   function shoppingRow(r){return `<button type="button" class="shop-row ${r.checked?'checked':''}" data-type="${r.type}" data-key="${esc(r.key)}" aria-pressed="${r.checked}"><span class="shop-box">${r.checked?icon('check'):''}</span><span class="shop-text"><span>${esc(r.label)}</span>${r.from?`<span class="shop-from">${esc(r.from)}</span>`:''}</span></button>`;}
 
@@ -434,18 +484,17 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     root.innerHTML = `
       <div class="dd-header">
         <div class="brand"><div>
-          <h1>Our Recipe Week</h1>
-          <div class="sub">${state.recipes.filter(r=>(r.kind||'dinner')==='dinner' && (r.bucket||'rotation')==='rotation').length} dinners in rotation · ${state.recipes.filter(r=>r.kind==='baking').length} baked goods · ${uniqueWeekIds().length} dinner${uniqueWeekIds().length===1?'':'s'} + ${state.bakingWeek.length} baked good${state.bakingWeek.length===1?'':'s'} planned this week</div>
+          <h1>Roommate Recipes</h1>
+          <div class="sub">${state.recipes.filter(r=>(r.bucket||'rotation')==='rotation').length} in rotation · ${state.recipes.filter(r=>r.bucket==='tryList').length} want to try · ${state.thisWeek.length} planned this week</div>
         </div></div>
         <div class="dd-tabs">
-          <button type="button" class="dd-tab ${state.tab==='recipes'?'active':''}" data-tab="recipes">${icon('book')}<span>Dinner Box</span></button>
-          <button type="button" class="dd-tab ${state.tab==='baking'?'active':''}" data-tab="baking">${icon('cake')}<span>Baking Box</span></button>
+          <button type="button" class="dd-tab ${state.tab==='recipes'?'active':''}" data-tab="recipes">${icon('book')}<span>Recipe Box</span></button>
           <button type="button" class="dd-tab ${state.tab==='week'?'active':''}" data-tab="week">${icon('calendar')}<span>This Week</span></button>
-          <button type="button" class="dd-tab" id="dd-shopping-mode-btn" style="background:#234f7b;color:#fff;border-color:#234f7b;">${icon('cart')}<span>Shopping List</span></button>
+          <button type="button" class="dd-tab" id="dd-shopping-mode-btn" style="background:#2f5233;color:#fff;border-color:#2f5233;">${icon('cart')}<span>Shopping List</span></button>
         </div>
       </div>
       <div style="margin:-10px 0 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-        <div class="dd-shared-note">Saved instantly to your shared Firebase database.</div>
+        <div class="dd-shared-note">Saved instantly to your shared Firebase database — every roommate sees the same data on any device.</div>
         <button class="dd-btn secondary" id="dd-refresh" style="padding:5px 10px;font-size:11.5px;">${icon('refresh')} Refresh</button>
       </div>
       <div id="dd-body"></div>
@@ -456,7 +505,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     if(refreshBtn) refreshBtn.addEventListener('click', () => { state.loaded=false; render(); loadState(); });
     const body = document.getElementById('dd-body');
     if(state.tab === 'recipes') renderRecipes(body);
-    else if(state.tab === 'baking') renderBaking(body);
     else if(state.tab === 'week') renderWeek(body);
   }
 
@@ -465,7 +513,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       <div class="dd-toolbar">
         <input class="dd-search" id="dd-search-input" placeholder="Search by name, ingredient, or cuisine…" value="${esc(state.search)}"/>
         <button class="dd-btn" id="dd-add-recipe">+ Add recipe</button>
-        ${state.recipes.some(r=>r.bucket==='tryList' && r.surpriseEligible===false) ? `<button class="dd-btn secondary" id="dd-fix-surprise" style="color:#8a4a34;border-color:#8a4a34;">Enable surprises for all Want-to-try</button>` : ''}
+        ${state.recipes.some(r=>r.bucket==='tryList' && r.surpriseEligible===false) ? `<button class="dd-btn secondary" id="dd-fix-surprise" style="color:#2f5233;border-color:#2f5233;">Enable surprises for all Want-to-try</button>` : ''}
       </div>
       <div class="dd-toolbar">
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
@@ -547,82 +595,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     `;
   }
 
-  function renderBaking(body){
-    body.innerHTML = `
-      <div class="dd-toolbar">
-        <input class="dd-search" id="dd-baking-search-input" placeholder="Search baked goods…" value="${esc(state.bakingSearch)}"/>
-        <button class="dd-btn" id="dd-add-baking">+ Add baked good</button>
-      </div>
-      <div class="dd-toolbar">
-        <div style="display:flex;gap:6px;flex-wrap:wrap;">
-          <button type="button" class="dd-chip ${state.bakingCategoryFilter===null?'on':''}" data-bcat="all">All</button>
-          <button type="button" class="dd-chip ${state.bakingCategoryFilter==='favorites'?'on':''}" data-bcat="favorites">${icon('heart')} Favorites</button>
-          ${BAKING_CATEGORIES.map(c => `<button type="button" class="dd-chip ${state.bakingCategoryFilter===c?'on':''}" data-bcat="${esc(c)}">${esc(c)}</button>`).join('')}
-        </div>
-        <div style="width:1px;background:var(--line);align-self:stretch;"></div>
-        <label style="display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);cursor:pointer;">
-          <input type="checkbox" id="dd-tap-view-toggle" style="width:auto;" ${state.tapOpensView?'checked':''}/>
-          Tapping a recipe opens View mode (uncheck to jump straight to Edit)
-        </label>
-      </div>
-      <div class="dd-grid" id="dd-baking-grid"></div>
-    `;
-    document.getElementById('dd-tap-view-toggle').addEventListener('change', async (e) => {
-      state.tapOpensView = e.target.checked;
-      await saveMeta();
-    });
-    let bakingSearchDebounce = null;
-    document.getElementById('dd-baking-search-input').addEventListener('input', e => {
-      state.bakingSearch = e.target.value;
-      clearTimeout(bakingSearchDebounce);
-      bakingSearchDebounce = setTimeout(() => renderBakingGrid(body), 120);
-    });
-    body.querySelectorAll('[data-bcat]').forEach(el => el.addEventListener('click', () => { const c = el.dataset.bcat; state.bakingCategoryFilter = c==='all'?null:c; renderBakingGrid(body); }));
-    document.getElementById('dd-add-baking').addEventListener('click', () => openRecipeModal(null, 'baking'));
-    renderBakingGrid(body);
-  }
-
-  function renderBakingGrid(body){
-    body.querySelectorAll("[data-bcat]").forEach(el=>el.classList.toggle("on",el.dataset.bcat===(state.bakingCategoryFilter||"all")));
-    const list = filteredBaking();
-    const grid = document.getElementById('dd-baking-grid');
-    if(!grid) return;
-    grid.innerHTML = list.map(r => bakingCardHtml(r)).join('') || `<div class="dd-empty"><div class="display">No baked goods yet</div>Add your first one above.</div>`;
-    grid.querySelectorAll('.dd-card').forEach(el => el.addEventListener('click', ev => { if(ev.target.closest('.dd-check,.dd-favorite')) return; if(state.tapOpensView) openRecipeViewModal(el.dataset.id); else openRecipeModal(el.dataset.id); }));
-    grid.querySelectorAll('.dd-check').forEach(el => el.addEventListener('click', async ev => { ev.stopPropagation(); await toggleBakingWeek(el.dataset.id); render(); }));
-    bindFavorites(grid,()=>renderBakingGrid(body));
-  }
-
-  function bakingCardHtml(r){
-    const inWeek = state.bakingWeek.includes(r.id);
-    const noIngr = !r.ingredients || r.ingredients.length === 0;
-    const preview = noIngr ? '' : r.ingredients.slice(0,4).map(i=>i.name).join(', ') + (r.ingredients.length>4?'…':'');
-    const total = (r.prepMinutes||0) + (r.cookMinutes||0);
-    return `
-      <div class="dd-card recipe-card" data-id="${esc(r.id)}">
-        ${cardTop(r)}
-        <div class="meta">
-          <span class="dd-tag">${esc(r.category||'Other')}</span>
-          ${r.yieldText?`<span>${esc(r.yieldText)}</span>`:''}
-          ${r.ovenTemp?`<span>· ${r.ovenTemp}°F</span>`:''}
-          ${total?`<span>· ${formatMinutes(total)} total</span>`:''}
-          ${noIngr?`<span class="dd-tag dd-badge-warn">needs ingredients</span>`:''}
-        </div>
-        <div class="ingr-preview">${esc(preview)}</div>
-        ${cardActions(r,inWeek)}
-      </div>
-    `;
-  }
-
-  async function toggleBakingWeek(id){
-    if(state.bakingWeek.includes(id)){
-      state.bakingWeek = state.bakingWeek.filter(x => x !== id);
-    } else {
-      state.bakingWeek.push(id);
-    }
-    await saveMeta();
-  }
-
   async function toggleWeek(id){
     const r = getRecipe(id);
     if(!r) return;
@@ -644,12 +616,9 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     await saveMeta();
   }
 
-  const BAKING_CATEGORIES = ["Cookies","Bread","Cake","Pie & Tart","Muffins & Quick Bread","Bars & Brownies","Other"];
-
   function openRecipeViewModal(id){
     const r = getRecipe(id);
     if(!r) return;
-    const isBaking = r.kind === 'baking';
     const total = (r.prepMinutes||0)+(r.cookMinutes||0);
     const back = document.createElement('div');
     back.className = 'dd-modal-back';
@@ -658,18 +627,12 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
         <button class="dd-close">&times;</button>
         <h2 style="margin-bottom:8px;">${esc(r.name)}</h2>
         <div class="meta" style="margin-bottom:16px;">
-          ${isBaking ? `
-            <span class="dd-tag">${esc(r.category||'Other')}</span>
-            ${r.yieldText?`<span>${esc(r.yieldText)}</span>`:''}
-            ${r.ovenTemp?`<span>· ${r.ovenTemp}°F</span>`:''}
-          ` : `
-            ${(r.bucket||'rotation')==='tryList'?`<span class="dd-tag dd-badge-try">Want to try</span>`:''}
-            <span class="dd-tag">${esc(r.protein)}</span>
-            ${r.cuisine?`<span class="dd-tag">${esc(r.cuisine)}</span>`:''}
-            <span>${r.servings||'–'} servings</span>
-            ${r.makesLeftovers?`<span class="dd-tag dd-badge-leftover">leftovers · 2 meals</span>`:''}
-          `}
+          ${(r.bucket||'rotation')==='tryList'?`<span class="dd-tag dd-badge-try">Want to try</span>`:''}
+          <span class="dd-tag">${esc(r.protein)}</span>
+          ${r.cuisine?`<span class="dd-tag">${esc(r.cuisine)}</span>`:''}
+          <span>${r.servings||'–'} servings</span>
           ${total?`<span>· ${formatMinutes(total)} total</span>`:''}
+          ${r.makesLeftovers?`<span class="dd-tag dd-badge-leftover">leftovers · 2 meals</span>`:''}
         </div>
         ${(r.ingredients||[]).length ? (
           r.recipeText ? `
@@ -720,39 +683,23 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     back.querySelector('#v-edit').addEventListener('click', () => { back.remove(); openRecipeModal(id); });
   }
 
-  function openRecipeModal(id, forceKind){
+  function openRecipeModal(id){
     const existing = id ? getRecipe(id) : null;
-    const kind = existing ? (existing.kind || 'dinner') : (forceKind || 'dinner');
-    const draft = existing ? JSON.parse(JSON.stringify(existing)) : (
-      kind === 'baking'
-      ? { id: uid(), kind:'baking', name:'', category:'Cookies', yieldText:'', ovenTemp:null, ingredients:[], notes:'', recipeText:'', prepMinutes:null, cookMinutes:null }
-      : { id: uid(), kind:'dinner', name:'', protein:'Chicken', cuisine:'', servings:4, bucket:'rotation', ingredients:[], notes:'', recipeText:'', surpriseEligible:true, prepMinutes:null, cookMinutes:null, makesLeftovers:false }
-    );
+    const draft = existing ? JSON.parse(JSON.stringify(existing)) : {
+      id: uid(), name:'', protein:'Chicken', cuisine:'', servings:4, bucket:'rotation',
+      ingredients:[], notes:'', recipeText:'', surpriseEligible:true, prepMinutes:null, cookMinutes:null, makesLeftovers:false
+    };
     if(!draft.ingredients) draft.ingredients = [];
-    if(draft.recipeText === undefined) draft.recipeText = '';
     let leftoversTouched = false;
     let autosaveTimer = null;
-    const isBaking = kind === 'baking';
 
     const back = document.createElement('div');
     back.className = 'dd-modal-back';
     back.innerHTML = `
       <div class="dd-modal">
         <button class="dd-close">&times;</button>
-        <h2>${existing? 'Edit recipe' : (isBaking ? 'Add a baked good' : 'Add a recipe')}</h2>
-        <div class="dd-field"><label>Name</label><input type="text" id="f-name" value="${esc(draft.name)}" placeholder="${isBaking?'e.g. Banana Bread':'e.g. Chicken Tikka'}"/></div>
-        ${isBaking ? `
-        <div class="dd-row2">
-          <div class="dd-field"><label>Category</label>
-            <select id="f-category">${BAKING_CATEGORIES.map(c=>`<option ${c===draft.category?'selected':''}>${c}</option>`).join('')}</select>
-          </div>
-          <div class="dd-field"><label>Yield (optional)</label><input type="text" id="f-yield" value="${esc(draft.yieldText||'')}" placeholder="e.g. 24 cookies"/></div>
-        </div>
-        <div class="dd-row2">
-          <div class="dd-field"><label>Oven temp °F (optional)</label><input type="number" id="f-oven" value="${draft.ovenTemp ?? ''}" min="0" placeholder="e.g. 350"/></div>
-          <div></div>
-        </div>
-        ` : `
+        <h2>${existing? 'Edit recipe' : 'Add a recipe'}</h2>
+        <div class="dd-field"><label>Name</label><input type="text" id="f-name" value="${esc(draft.name)}" placeholder="e.g. Chicken Tikka"/></div>
         <div class="dd-row2">
           <div class="dd-field"><label>List</label>
             <select id="f-bucket">
@@ -768,7 +715,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
           <div class="dd-field"><label>Cuisine (optional)</label><input type="text" id="f-cuisine" value="${esc(draft.cuisine||'')}" placeholder="e.g. Indian"/></div>
           <div class="dd-field"><label>Servings</label><input type="number" id="f-servings" value="${draft.servings||4}" min="1"/></div>
         </div>
-        `}
         <div class="dd-row3">
           <div class="dd-field"><label>Prep time</label>
             <div style="display:flex;gap:6px;align-items:center;">
@@ -776,7 +722,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
               <input type="number" id="f-prep-m" value="${draft.prepMinutes ? (draft.prepMinutes%60)||'' : ''}" min="0" max="59" placeholder="0" style="width:100%;"/><span class="dd-help">m</span>
             </div>
           </div>
-          <div class="dd-field"><label>${isBaking?'Bake time':'Cook time'}</label>
+          <div class="dd-field"><label>Cook time</label>
             <div style="display:flex;gap:6px;align-items:center;">
               <input type="number" id="f-cook-h" value="${draft.cookMinutes ? Math.floor(draft.cookMinutes/60)||'' : ''}" min="0" placeholder="0" style="width:100%;"/><span class="dd-help">h</span>
               <input type="number" id="f-cook-m" value="${draft.cookMinutes ? (draft.cookMinutes%60)||'' : ''}" min="0" max="59" placeholder="0" style="width:100%;"/><span class="dd-help">m</span>
@@ -784,7 +730,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
           </div>
           <div class="dd-field"><label>Total time</label><input type="text" id="f-total" value="${formatMinutes((draft.prepMinutes||0)+(draft.cookMinutes||0))}" disabled/></div>
         </div>
-        ${!isBaking ? `
         <div class="dd-field">
           <label style="display:flex;align-items:center;gap:8px;text-transform:none;font-weight:600;color:var(--ink);">
             <input type="checkbox" id="f-leftovers" style="width:auto;" ${draft.makesLeftovers?'checked':''}/>
@@ -798,7 +743,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
             Eligible for random "Suggest my week" swap-ins
           </label>
         </div>
-        ` : ''}
         <div class="dd-field">
           <label>Paste ingredients (one per line, or comma-separated)</label>
           <textarea id="f-paste" placeholder="2 cups flour&#10;1 tsp salt&#10;3 eggs" style="min-height:70px;"></textarea>
@@ -814,7 +758,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
         <div class="dd-autosave-note" id="f-autosave-note"></div>
         <div class="dd-modal-actions">
           ${existing? `<button class="dd-btn secondary" id="f-delete" style="color:var(--danger);border-color:var(--danger);">Delete recipe</button>` : ''}
-          ${existing && !isBaking && draft.bucket==='tryList'? `<button class="dd-btn secondary" id="f-mark-tried">✓ Tried it — move to Rotation</button>` : ''}
+          ${existing && draft.bucket==='tryList'? `<button class="dd-btn secondary" id="f-mark-tried">✓ Tried it — move to Rotation</button>` : ''}
           <div style="flex:1;"></div>
           <button class="dd-btn secondary" id="f-cancel">Close</button>
           <button class="dd-btn" id="f-save">Save & close</button>
@@ -845,18 +789,11 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
 
     function readFormIntoDraft(){
       draft.name = back.querySelector('#f-name').value.trim() || draft.name;
-      if(isBaking){
-        draft.category = back.querySelector('#f-category').value;
-        draft.yieldText = back.querySelector('#f-yield').value.trim();
-        const ovenVal = back.querySelector('#f-oven').value;
-        draft.ovenTemp = ovenVal ? +ovenVal : null;
-      } else {
-        draft.bucket = back.querySelector('#f-bucket').value;
-        draft.surpriseEligible = back.querySelector('#f-surprise') ? back.querySelector('#f-surprise').checked : draft.surpriseEligible;
-        draft.protein = back.querySelector('#f-protein').value;
-        draft.cuisine = back.querySelector('#f-cuisine').value.trim();
-        draft.servings = +back.querySelector('#f-servings').value || 4;
-      }
+      draft.bucket = back.querySelector('#f-bucket').value;
+      draft.surpriseEligible = back.querySelector('#f-surprise') ? back.querySelector('#f-surprise').checked : draft.surpriseEligible;
+      draft.protein = back.querySelector('#f-protein').value;
+      draft.cuisine = back.querySelector('#f-cuisine').value.trim();
+      draft.servings = +back.querySelector('#f-servings').value || 4;
       const prepH = +back.querySelector('#f-prep-h').value || 0;
       const prepM = +back.querySelector('#f-prep-m').value || 0;
       const cookH = +back.querySelector('#f-cook-h').value || 0;
@@ -864,7 +801,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       draft.prepMinutes = (prepH*60 + prepM) || null;
       draft.cookMinutes = (cookH*60 + cookM) || null;
       back.querySelector('#f-total').value = formatMinutes((draft.prepMinutes||0)+(draft.cookMinutes||0));
-      if(!isBaking) draft.makesLeftovers = back.querySelector('#f-leftovers').checked;
+      draft.makesLeftovers = back.querySelector('#f-leftovers').checked;
       draft.recipeText = back.querySelector('#f-recipe-text').value.trim();
       draft.notes = back.querySelector('#f-notes').value.trim();
     }
@@ -886,27 +823,18 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       }, 700);
     }
 
-    back.querySelectorAll('#f-name,#f-notes,#f-recipe-text').forEach(el => el.addEventListener('input', scheduleAutosave));
-    if(isBaking){
-      back.querySelectorAll('#f-category').forEach(el => el.addEventListener('change', scheduleAutosave));
-      back.querySelectorAll('#f-yield,#f-oven').forEach(el => el.addEventListener('input', scheduleAutosave));
-    } else {
-      back.querySelectorAll('#f-bucket,#f-protein').forEach(el => el.addEventListener('change', scheduleAutosave));
-      back.querySelector('#f-cuisine').addEventListener('input', scheduleAutosave);
-      back.querySelector('#f-servings').addEventListener('input', (e) => {
-        if(!leftoversTouched){
-          back.querySelector('#f-leftovers').checked = (+e.target.value || 0) > 4;
-        }
-        scheduleAutosave();
-      });
-      back.querySelector('#f-leftovers').addEventListener('change', () => { leftoversTouched = true; scheduleAutosave(); });
-      const surpriseEl = back.querySelector('#f-surprise');
-      if(surpriseEl) surpriseEl.addEventListener('change', scheduleAutosave);
-      back.querySelector('#f-bucket').addEventListener('change', e => {
-        back.querySelector('#f-surprise-wrap').style.display = e.target.value === 'tryList' ? 'block' : 'none';
-      });
-    }
+    back.querySelectorAll('#f-name,#f-cuisine,#f-notes,#f-recipe-text').forEach(el => el.addEventListener('input', scheduleAutosave));
+    back.querySelectorAll('#f-bucket,#f-protein').forEach(el => el.addEventListener('change', scheduleAutosave));
+    back.querySelector('#f-servings').addEventListener('input', (e) => {
+      if(!leftoversTouched){
+        back.querySelector('#f-leftovers').checked = (+e.target.value || 0) > 4;
+      }
+      scheduleAutosave();
+    });
     back.querySelectorAll('#f-prep-h,#f-prep-m,#f-cook-h,#f-cook-m').forEach(el => el.addEventListener('input', scheduleAutosave));
+    back.querySelector('#f-leftovers').addEventListener('change', () => { leftoversTouched = true; scheduleAutosave(); });
+    const surpriseEl = back.querySelector('#f-surprise');
+    if(surpriseEl) surpriseEl.addEventListener('change', scheduleAutosave);
 
     back.querySelector('#f-parse-btn').addEventListener('click', () => {
       const text = back.querySelector('#f-paste').value;
@@ -926,13 +854,15 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     back.querySelector('.dd-close').addEventListener('click', () => back.remove());
     back.querySelector('#f-cancel').addEventListener('click', () => back.remove());
     back.addEventListener('click', e => { if(e.target === back) back.remove(); });
+    back.querySelector('#f-bucket').addEventListener('change', e => {
+      back.querySelector('#f-surprise-wrap').style.display = e.target.value === 'tryList' ? 'block' : 'none';
+    });
 
     if(existing){
       back.querySelector('#f-delete').addEventListener('click', async () => {
         if(confirm(`Delete "${existing.name}"? This can't be undone.`)){
           state.recipes = state.recipes.filter(r => r.id !== existing.id);
           state.thisWeek = state.thisWeek.filter(id2 => id2 !== existing.id);
-          state.bakingWeek = state.bakingWeek.filter(id2 => id2 !== existing.id);
           await deleteRecipeRow(existing.id);
           await saveMeta();
           back.remove(); render();
@@ -1011,8 +941,8 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   function uniqueWeekIds(){ return Array.from(new Set(state.thisWeek)); }
 
   function suggestWeek(){
-    const pool = state.recipes.filter(r => r.kind==='dinner' && (r.bucket||'rotation')==='rotation');
-    const tryPool = state.recipes.filter(r => r.kind==='dinner' && r.bucket==='tryList' && r.surpriseEligible!==false);
+    const pool = state.recipes.filter(r => (r.bucket||'rotation')==='rotation');
+    const tryPool = state.recipes.filter(r => r.bucket==='tryList' && r.surpriseEligible!==false);
     if(pool.length===0 && tryPool.length===0) return [];
     const shuffled = pool.slice().sort(()=>Math.random()-0.5);
     const usedProteins = {};
@@ -1059,7 +989,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
 
   function guidedSuggestWeek(proteinCounts, maxTime, maxLeftovers){
     const pool = state.recipes.filter(r => {
-      if(r.kind !== 'dinner') return false;
       const ok = (r.bucket||'rotation')==='rotation' || (r.bucket==='tryList' && r.surpriseEligible!==false);
       if(!ok) return false;
       if(maxTime){ const total=(r.prepMinutes||0)+(r.cookMinutes||0); if(!total || total>maxTime) return false; }
@@ -1097,7 +1026,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   }
 
   function renderWeek(body){
-    const shared = findSharedIngredients(uniqueWeekIds().concat(Array.from(new Set(state.bakingWeek))));
+    const shared = findSharedIngredients(uniqueWeekIds());
     const colors = ['#8a6f44','#b03a2e','#2b261f','#4a5d4e','#7851a9'];
     body.innerHTML = `
       <div class="dd-toolbar">
@@ -1124,21 +1053,8 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
           </div>
         `).join('') : `<div class="dd-shared-none">No overlapping ingredients yet.</div>`}
       </div>
-      <div class="dd-help">Tip: leftover recipes fill 2 slots automatically. Use + Add to Week on a recipe in the Dinner Box, or use "Suggest my week".</div>
-      <div style="margin-top:32px;border-top:1px solid var(--line);padding-top:24px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-          <h3 style="margin:0;">Baking this week</h3>
-          <button class="dd-btn secondary" id="dd-add-baking-week">+ Add baked good</button>
-        </div>
-        <div class="dd-grid" id="dd-baking-week-list">
-          ${state.bakingWeek.length ? state.bakingWeek.map(id => {
-            const r = getRecipe(id);
-            if(!r) return '';
-            return `<div class="dd-card" data-view-baking-id="${id}" style="cursor:pointer;"><h3>${esc(r.name)}</h3><div class="meta"><span class="dd-tag">${esc(r.category||'Other')}</span></div><div class="dd-slot-actions"><button class="dd-btn secondary" data-remove-baking="${id}">Remove</button></div></div>`;
-          }).join('') : `<div class="dd-empty"><div class="display">No baking planned</div>Add something sweet whenever you want.</div>`}
-        </div>
-      </div>
-      <h3 style="margin-top:32px;border-top:1px solid var(--line);padding-top:24px;">Your Dinner Box</h3>
+      <div class="dd-help">Tip: leftover recipes fill 2 slots automatically. Use + Add to Week on a recipe in the Recipe Box, or use "Suggest my week".</div>
+      <h3 style="margin-top:32px;border-top:1px solid var(--line);padding-top:24px;">Your Recipe Box</h3>
       <div id="dd-inline-recipes"></div>
     `;
     const slotsEl = document.getElementById('dd-slots');
@@ -1152,7 +1068,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       const isPairEnd = r.makesLeftovers && state.thisWeek[i-1] === id;
       return `
         <div class="dd-slot filled" data-view-id="${id}" style="cursor:pointer;">
-          <div class="num">Slot ${i+1} · ${esc(r.protein)}${isTry?' · <span style="color:#614d0b;background:#f5eccd;padding:1px 4px;border-radius:3px;">want to try</span>':''}${(isPairStart||isPairEnd)?' · <span style="color:#8a4a34;background:#f3e2d9;padding:1px 4px;border-radius:3px;">leftovers</span>':''}</div>
+          <div class="num">Slot ${i+1} · ${esc(r.protein)}${isTry?' · <span style="color:#614d0b;background:#f5eccd;padding:1px 4px;border-radius:3px;">want to try</span>':''}${(isPairStart||isPairEnd)?' · <span style="color:#2f5233;background:#dfeee0;padding:1px 4px;border-radius:3px;">leftovers</span>':''}</div>
           <h4>${esc(r.name)}</h4>
           <div class="meta">${r.cuisine?esc(r.cuisine)+' · ':''}${r.servings||'–'} servings${noIngr?' · <span style="color:var(--danger);">needs ingredients</span>':''}</div>
           <div class="dd-slot-actions">
@@ -1176,7 +1092,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       if(ev.target.closest('[data-swap-idx]') || ev.target.closest('[data-remove-idx]')) return;
       if(state.tapOpensView) openRecipeViewModal(el.dataset.viewId); else openRecipeModal(el.dataset.viewId);
     }));
-    document.getElementById('dd-suggest').addEventListener('click', async () => { state.thisWeek = suggestWeek(); state.clearedGroceryRecipes = state.clearedGroceryRecipes.filter(id => state.bakingWeek.includes(id)); state.checkedGrocery = {}; await saveMeta(); renderWeek(body); });
+    document.getElementById('dd-suggest').addEventListener('click', async () => { state.thisWeek = suggestWeek(); state.clearedGroceryRecipes = []; state.checkedGrocery = {}; await saveMeta(); renderWeek(body); });
     document.getElementById('dd-guided').addEventListener('click', () => openGuidedModal(body));
     document.getElementById('dd-try-chance').addEventListener('change', async e => { state.tryChance = parseFloat(e.target.value); await saveMeta(); });
     document.getElementById('dd-week-size').addEventListener('change', async e => {
@@ -1187,19 +1103,9 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       if(state.thisWeek.length > val) state.thisWeek = state.thisWeek.slice(0, val);
       await saveMeta(); renderWeek(body);
     });
-    document.getElementById('dd-add-baking-week').addEventListener('click', () => openBakingFillPicker(body));
-    document.querySelectorAll('[data-remove-baking]').forEach(el => el.addEventListener('click', async () => {
-      state.bakingWeek = state.bakingWeek.filter(x => x !== el.dataset.removeBaking);
-      await saveMeta(); renderWeek(body);
-    }));
-    document.querySelectorAll('[data-view-baking-id]').forEach(el => el.addEventListener('click', (ev) => {
-      if(ev.target.closest('[data-remove-baking]')) return;
-      if(state.tapOpensView) openRecipeViewModal(el.dataset.viewBakingId); else openRecipeModal(el.dataset.viewBakingId);
-    }));
     document.getElementById('dd-clear-week').addEventListener('click', async () => {
-      if(confirm(`Clear all ${state.weekSize} slots plus baking — this also empties the grocery list, including anything you added manually. Continue?`)){
+      if(confirm(`Clear all ${state.weekSize} slots — this also empties the grocery list, including anything you added manually. Continue?`)){
         state.thisWeek = [];
-        state.bakingWeek = [];
         state.extraGrocery = [];
         state.checkedGrocery = {};
         state.staplesActive = {};
@@ -1235,11 +1141,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
           <input type="number" id="g-leftovers" min="0" max="${Math.floor(state.weekSize/2)}" value="1"/>
           <div class="dd-help" style="margin-top:4px;">Each one fills 2 of your ${state.weekSize} slots. Set to 0 for none, or higher if you want more leftover nights this week.</div>
         </div>
-        <div class="dd-field">
-          <label>How many baked goods this week?</label>
-          <input type="number" id="g-baking" min="0" max="${state.recipes.filter(r=>r.kind==='baking').length}" value="0"/>
-          <div class="dd-help" style="margin-top:4px;">Separate from your dinner slots — set dinners to 0 above if you want a baking-only week.</div>
-        </div>
         <div class="dd-modal-actions">
           <button class="dd-btn secondary" id="g-cancel">Cancel</button>
           <button class="dd-btn" id="g-generate">Generate</button>
@@ -1258,9 +1159,6 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       const maxLeftovers = parseInt(back.querySelector('#g-leftovers').value);
       const result = guidedSuggestWeek(proteinCounts, maxTimeVal ? +maxTimeVal : null, isNaN(maxLeftovers) ? 1 : maxLeftovers);
       state.thisWeek = result.picked;
-      const bakingCount = parseInt(back.querySelector('#g-baking').value) || 0;
-      const bakingPool = state.recipes.filter(r => r.kind==='baking').sort(()=>Math.random()-0.5);
-      state.bakingWeek = bakingCount > 0 ? bakingPool.slice(0, bakingCount).map(r=>r.id) : [];
       state.clearedGroceryRecipes = [];
       state.checkedGrocery = {};
       await saveMeta(); back.remove(); renderWeek(weekBody);
@@ -1268,34 +1166,10 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     });
   }
 
-  function openBakingFillPicker(weekBody){
-    const back = document.createElement('div');
-    back.className = 'dd-modal-back';
-    const options = state.recipes.filter(r => r.kind==='baking' && !state.bakingWeek.includes(r.id)).sort((a,b)=>(a.name||'').localeCompare(b.name||''));
-    back.innerHTML = `
-      <div class="dd-modal">
-        <button class="dd-close">&times;</button>
-        <h2>Add a baked good to this week</h2>
-        <div class="dd-grid">
-          ${options.map(r => `<div class="dd-card" data-id="${r.id}" style="cursor:pointer;"><h3>${esc(r.name)}</h3><div class="meta"><span class="dd-tag">${esc(r.category||'Other')}</span></div></div>`).join('') || `<div class="dd-empty"><div class="display">Nothing left to add</div>Every baked good is already planned, or your Baking Box is empty.</div>`}
-        </div>
-      </div>
-    `;
-    document.body.appendChild(back);
-    back.querySelector('.dd-close').addEventListener('click', () => back.remove());
-    back.addEventListener('click', e => { if(e.target === back) back.remove(); });
-    back.querySelectorAll('.dd-card').forEach(el => el.addEventListener('click', async () => {
-      state.bakingWeek.push(el.dataset.id);
-      await saveMeta();
-      back.remove();
-      renderWeek(weekBody);
-    }));
-  }
-
   function openFillPicker(slotIdx, weekBody){
     const back = document.createElement('div');
     back.className = 'dd-modal-back';
-    const options = state.recipes.filter(r => r.kind==='dinner' && !state.thisWeek.includes(r.id)).sort((a,b)=>(a.name||'').localeCompare(b.name||''));
+    const options = state.recipes.filter(r => !state.thisWeek.includes(r.id)).sort((a,b)=>(a.name||'').localeCompare(b.name||''));
     back.innerHTML = `
       <div class="dd-modal">
         <button class="dd-close">&times;</button>
@@ -1331,7 +1205,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     const currentId = state.thisWeek[slotIdx];
     const back = document.createElement('div');
     back.className = 'dd-modal-back';
-    const options = state.recipes.filter(r => r.kind==='dinner' && (!state.thisWeek.includes(r.id) || r.id === currentId)).sort((a,b)=>(a.name||'').localeCompare(b.name||''));
+    const options = state.recipes.filter(r => !state.thisWeek.includes(r.id) || r.id === currentId).sort((a,b)=>(a.name||'').localeCompare(b.name||''));
     back.innerHTML = `
       <div class="dd-modal">
         <button class="dd-close">&times;</button>
@@ -1363,14 +1237,117 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     }));
   }
 
+  // Shopping-only aliases: never modify saved recipe ingredients.
+  const SHOP_ALIASES = new Map();
+  function shoppingAlias(category, name, aliases, allowSize=false){
+    const entry = {category,name,allowSize};
+    [name,...aliases.split('|')].filter(Boolean).forEach(alias=>SHOP_ALIASES.set(alias,entry));
+  }
+  const produce = (name,aliases,allowSize=true)=>shoppingAlias('Produce',name,aliases,allowSize);
+  produce('yellow onions','onion|onions|yellow onion');
+  produce('red onions','red onion');
+  produce('white onions','white onion');
+  produce('sweet onions','sweet onion');
+  produce('vidalia onions','vidalia onion');
+  produce('green onions','green onion|scallion|scallions|spring onion|spring onions',false);
+  produce('shallots','shallot');
+  produce('green bell peppers','bell pepper|bell peppers|green bell pepper');
+  produce('red bell peppers','red bell pepper');
+  produce('yellow bell peppers','yellow bell pepper');
+  produce('orange bell peppers','orange bell pepper');
+  produce('jalapeños','jalapeno|jalapenos|jalapeño');
+  produce('serrano peppers','serrano pepper');
+  produce('carrots','carrot');
+  produce('baby carrots','baby carrot',false);
+  produce('celery','celery stalk|celery stalks|stalk of celery|stalks of celery|celery rib|celery ribs|rib of celery|ribs of celery',false);
+  produce('garlic cloves','garlic clove|clove of garlic|cloves of garlic|clove garlic|cloves garlic',false);
+  produce('garlic bulbs','garlic bulb|bulb of garlic|bulbs of garlic|head of garlic|heads of garlic|garlic head|garlic heads',false);
+  produce('garlic','fresh garlic',false);
+  for(const [plural,singular] of [['potatoes','potato'],['russet potatoes','russet potato'],['yukon gold potatoes','yukon gold potato'],['red potatoes','red potato'],['sweet potatoes','sweet potato'],['tomatoes','tomato'],['roma tomatoes','roma tomato'],['cherry tomatoes','cherry tomato'],['grape tomatoes','grape tomato'],['lemons','lemon'],['limes','lime'],['oranges','orange'],['apples','apple'],['bananas','banana'],['avocados','avocado'],['cucumbers','cucumber'],['zucchini','zucchinis'],['eggplants','eggplant'],['mushrooms','mushroom'],['button mushrooms','button mushroom'],['cremini mushrooms','cremini mushroom'],['portobello mushrooms','portobello mushroom'],['broccoli','broccoli'],['cauliflower','cauliflower'],['leeks','leek'],['radishes','radish'],['pears','pear'],['peaches','peach'],['strawberries','strawberry'],['blueberries','blueberry'],['raspberries','raspberry'],['cabbage','cabbages'],['green cabbage','green cabbages'],['red cabbage','red cabbages']]) produce(plural,singular);
+  for(const [name,aliases] of [['fresh basil','basil leaves|fresh basil leaves'],['fresh parsley','parsley leaves|fresh parsley leaves'],['fresh cilantro','cilantro leaves|fresh cilantro leaves'],['fresh spinach','fresh spinach leaves'],['fresh ginger','ginger root|fresh ginger root']]) produce(name,aliases,false);
+  const meat=(name,aliases)=>shoppingAlias('Meat',name,aliases);
+  for(const [name,aliases] of [['chicken breasts','chicken breast'],['boneless skinless chicken breasts','boneless skinless chicken breast|boneless, skinless chicken breast|boneless, skinless chicken breasts|skinless boneless chicken breast|skinless boneless chicken breasts'],['chicken thighs','chicken thigh'],['boneless skinless chicken thighs','boneless skinless chicken thigh|boneless, skinless chicken thigh|boneless, skinless chicken thighs'],['chicken drumsticks','chicken drumstick'],['chicken wings','chicken wing'],['pork chops','pork chop'],['pork tenderloin','pork tenderloins'],['ground beef','minced beef'],['ground turkey','minced turkey'],['ground pork','minced pork'],['ground chicken','minced chicken'],['bacon','bacon strips|strips of bacon|bacon slices|slices of bacon'],['italian sausage','italian sausages'],['steaks','steak']]) meat(name,aliases);
+  const dairy=(name,aliases)=>shoppingAlias('Dairy & Eggs',name,aliases);
+  for(const [name,aliases] of [['eggs','egg'],['large eggs','large egg'],['egg whites','egg white'],['egg yolks','egg yolk'],['butter',''],['unsalted butter',''],['salted butter',''],['milk',''],['whole milk',''],['2% milk','reduced fat milk'],['1% milk','low fat milk'],['skim milk','nonfat milk|fat free milk'],['heavy cream','heavy whipping cream'],['whipping cream',''],['half-and-half','half and half'],['sour cream',''],['cream cheese',''],['parmesan','parmesan cheese'],['mozzarella','mozzarella cheese'],['cheddar','cheddar cheese'],['greek yogurt','']]) dairy(name,aliases);
+  const spice=(name,aliases)=>shoppingAlias('Spices & Condiments',name,aliases);
+  for(const [name,aliases] of [['black pepper','ground black pepper|freshly ground black pepper'],['white pepper','ground white pepper|freshly ground white pepper'],['cayenne pepper','cayenne|ground cayenne pepper'],['black peppercorns','black peppercorn'],['white peppercorns','white peppercorn'],['red pepper flakes','crushed red pepper|crushed red pepper flakes'],['garlic powder',''],['onion powder',''],['salt',''],['kosher salt',''],['sea salt',''],['table salt',''],['paprika',''],['smoked paprika',''],['sweet paprika',''],['hot paprika',''],['cumin','ground cumin'],['cumin seeds','cumin seed'],['cinnamon','ground cinnamon'],['cinnamon sticks','cinnamon stick'],['dried basil',''],['dried oregano',''],['dried thyme',''],['olive oil',''],['extra virgin olive oil','extra-virgin olive oil|evoo'],['vegetable oil',''],['canola oil',''],['soy sauce',''],['low sodium soy sauce','low-sodium soy sauce'],['mayonnaise','mayo'],['ketchup',''],['dijon mustard',''],['yellow mustard',''],['cooking spray',''],['white vinegar','distilled white vinegar'],['apple cider vinegar','cider vinegar'],['balsamic vinegar',''],['vanilla extract','pure vanilla extract']]) spice(name,aliases);
+  const grain=(name,aliases)=>shoppingAlias('Grains & Bread',name,aliases);
+  for(const [name,aliases] of [['all-purpose flour','all purpose flour|ap flour|flour'],['bread flour',''],['cake flour',''],['whole wheat flour','whole-wheat flour'],['self-rising flour','self rising flour'],['rice',''],['white rice',''],['brown rice',''],['basmati rice',''],['jasmine rice',''],['bread crumbs','breadcrumbs'],['panko bread crumbs','panko breadcrumbs|panko'],['tortillas','tortilla'],['flour tortillas','flour tortilla'],['corn tortillas','corn tortilla'],['hamburger buns','hamburger bun'],['hot dog buns','hot dog bun']]) grain(name,aliases);
+  const pantry=(name,aliases)=>shoppingAlias('Pantry & Canned',name,aliases);
+  for(const [name,aliases] of [['chickpeas','chickpea|garbanzo bean|garbanzo beans'],['canned chickpeas','canned garbanzo beans|canned garbanzo bean|canned chickpea'],['black beans','black bean'],['kidney beans','kidney bean'],['tomato paste',''],['tomato sauce',''],['canned diced tomatoes',''],['canned crushed tomatoes',''],['peanut butter',''],['granulated sugar','white sugar|sugar'],['brown sugar',''],['light brown sugar',''],['dark brown sugar',''],['powdered sugar','confectioners sugar|confectioners’ sugar|confectioners\' sugar|icing sugar'],['baking soda','bicarbonate of soda'],['baking powder',''],['cornstarch','corn starch'],['yeast',''],['active dry yeast',''],['instant yeast',''],['pickles','pickle']]) pantry(name,aliases);
+  for(const name of ['chicken stock','chicken broth','beef stock','beef broth','vegetable stock','vegetable broth','low sodium chicken broth','low sodium chicken stock']) shoppingAlias('Beverages & Broths',name,'');
+
+  const SHOP_PREP = '(?:(?:finely|roughly|thinly|freshly)\\s+)?(?:chopped|diced|minced|sliced|peeled|trimmed|crushed|grated|shredded|cubed|julienned|halved|quartered|seeded|cored)';
+  function shoppingName(raw,unit='count'){
+    const original=String(raw||'').trim().toLowerCase().replace(/\s+/g,' ');
+    let cleaned=original, size='';
+    // Strip only recognized preparation phrases, and only use the result for known ingredients.
+    for(let i=0;i<5;i++){
+      const next=cleaned.replace(new RegExp('^'+SHOP_PREP+'\\s+'),'')
+        .replace(new RegExp('(?:,\\s*|\\s+|\\s*\\()'+SHOP_PREP+'\\)?$'),'').trim();
+      if(next===cleaned) break; cleaned=next;
+    }
+    let match=SHOP_ALIASES.get(original)||SHOP_ALIASES.get(cleaned);
+    if(!match && unit==='count'){
+      const sized=cleaned.match(/^(small|medium|large|extra-large)\s+(.+)$/);
+      if(sized){const candidate=SHOP_ALIASES.get(sized[2]);if(candidate&&candidate.allowSize){match=candidate;size=sized[1];}}
+    }
+    return match?{name:match.name,category:match.category,size}:{name:original,category:null,size:''};
+  }
+  function shoppingMeasure(rawUnit){
+    const raw=String(rawUnit||'count').trim().toLowerCase();
+    const unit=UNIT_SYNONYMS[raw]||raw;
+    if(unit==='oz')return {unit:'lb',factor:1/16,original:unit};
+    if(unit==='kg')return {unit:'g',factor:1000,original:unit};
+    return {unit,factor:1,original:unit};
+  }
+  function shoppingAmount(raw){
+    let s=String(raw??'').trim();
+    if(!s)return null;
+    const unicode={'¼':'1/4','½':'1/2','¾':'3/4','⅓':'1/3','⅔':'2/3','⅛':'1/8','⅜':'3/8','⅝':'5/8','⅞':'7/8','⅕':'1/5','⅖':'2/5','⅗':'3/5','⅘':'4/5','⅙':'1/6','⅚':'5/6'};
+    s=s.replace(/[¼½¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘⅙⅚]/g,(v,offset)=>((offset>0&&/\d/.test(s[offset-1]))?' ':'')+unicode[v]).replace(/⁄/g,'/');
+    const mixed=s.match(/^(?:(\d+)[\s-]+)?(\d+)\s*\/\s*(\d+)$/);
+    if(mixed&&+mixed[3]>0)return +(mixed[1]||0)+(+mixed[2]/+mixed[3]);
+    if(/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(s)&&Number.isFinite(+s))return +s;
+    return null;
+  }
+  function shoppingFormatAmount(value){
+    if(!Number.isFinite(value))return '';
+    const whole=Math.floor(value+1e-9), fraction=value-whole;
+    if(Math.abs(fraction)<1e-8)return String(whole);
+    for(const denominator of [2,3,4,5,6,8,10,12,16]){
+      const numerator=Math.round(fraction*denominator);
+      if(numerator>0&&numerator<denominator&&Math.abs(fraction-numerator/denominator)<1e-8)return `${whole?whole+' ':''}${numerator}/${denominator}`;
+    }
+    return String(+value.toFixed(6));
+  }
+  function shoppingQuantity(item){
+    let unit=item.unit, value=item.amount;
+    if(unit==='lb'&&item.units.size===1&&item.units.has('oz')){unit='oz';value*=16;}
+    if(unit==='g'&&item.units.has('kg')&&(!item.units.has('g')||value>=1000)){unit='kg';value/=1000;}
+    const parts=[];
+    if(item.hasAmount)parts.push(`${shoppingFormatAmount(value)}${unit==='count'?'':' '+unit}`);
+    for(const entry of item.unquantified)parts.push(entry);
+    let qty=parts.join(' + ');
+    const sizes=Object.entries(item.sizes).map(([size,n])=>`${shoppingFormatAmount(n)} ${size}`);
+    if(sizes.length)qty+=(qty?'; ':'')+'including '+sizes.join(', ');
+    return qty;
+  }
+  function groceryItemKey(cat,item){return 'shop-v2|'+JSON.stringify([cat,item.name,item.unit]);}
+  function groceryFlag(flags,cat,item,all){
+    const key=groceryItemKey(cat,item);
+    if(Object.prototype.hasOwnProperty.call(flags,key))return !!flags[key];
+    const keys=[...item.legacyKeys];
+    return keys.length>0&&(all?keys.every(k=>!!flags[k]):keys.some(k=>!!flags[k]));
+  }
   function isStapleName(name){
-    const n = (name||'').toLowerCase();
-    return state.staples.some(s => n.includes(s.toLowerCase()));
+    const identity=shoppingName(name).name;
+    return state.staples.some(s=>String(s).trim()&&shoppingName(s).name===identity);
   }
 
   // The shopping list is derived from planned recipes, except those already cleared.
   function plannedGroceryRecipeIds(){
-    return Array.from(new Set(uniqueWeekIds().concat(Array.from(new Set(state.bakingWeek))))).filter(Boolean);
+    return Array.from(new Set(uniqueWeekIds())).filter(Boolean);
   }
 
   function groceryRecipeIds(){
@@ -1394,19 +1371,30 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   }
 
   function buildGroceryList(){
-    const groups = {};
-    const allIds = groceryRecipeIds();
-    allIds.forEach(id => {
-      const r = getRecipe(id);
-      if(!r) return;
-      (r.ingredients||[]).forEach(ing => {
-        if(!ing || !ing.name) return;
-        const cat = ing.category || 'Other';
-        groups[cat] = groups[cat] || {};
-        const key = ing.name + '|' + ing.unit;
-        if(!groups[cat][key]) groups[cat][key] = {name:ing.name, unit:ing.unit, amount:0, from:[], isStaple: isStapleName(ing.name)};
-        groups[cat][key].amount += parseFraction(ing.amount);
-        groups[cat][key].from.push(r.name);
+    const groups=Object.create(null);
+    groceryRecipeIds().forEach(id=>{
+      const r=getRecipe(id);
+      if(!r)return;
+      (r.ingredients||[]).forEach(ing=>{
+        if(!ing||!String(ing.name||'').trim())return;
+        const measure=shoppingMeasure(ing.unit);
+        const identity=shoppingName(ing.name,measure.unit);
+        const cat=identity.category||ing.category||'Other';
+        const bucket=groups[cat]||(groups[cat]=Object.create(null));
+        const key=JSON.stringify([identity.name,measure.unit]);
+        const item=bucket[key]||(bucket[key]={name:identity.name,unit:measure.unit,amount:0,hasAmount:false,unquantified:[],units:new Set(),sizes:Object.create(null),from:[],legacyKeys:new Set(),isStaple:isStapleName(identity.name)});
+        item.units.add(measure.original);
+        item.legacyKeys.add((ing.category||'Other')+'|'+ing.name+'|'+ing.unit);
+        const amount=shoppingAmount(ing.amount);
+        if(amount!==null){
+          item.amount+=amount*measure.factor;item.hasAmount=true;
+          if(identity.size)item.sizes[identity.size]=(item.sizes[identity.size]||0)+amount;
+        }else{
+          const raw=String(ing.amount??'').trim();
+          const note=raw?`${raw}${measure.original==='count'?'':' '+measure.original}`:'amount not specified';
+          item.unquantified.push(note+(identity.size?' ('+identity.size+')':''));
+        }
+        if(!item.from.includes(r.name))item.from.push(r.name);
       });
     });
     return groups;
@@ -1419,7 +1407,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
       <div class="dd-modal">
         <button class="dd-close">&times;</button>
         <h2>Pantry staples</h2>
-        <div class="dd-help" style="margin-bottom:12px;">Anything matching a word here gets pulled out of your grocery list into its own "usually on hand" section — one per line. If you're actually out of something, use "Need this — add to list" on that item instead of editing this list.</div>
+        <div class="dd-help" style="margin-bottom:12px;">Ingredients matching these exact names or approved equivalents get pulled out of your grocery list into its own "usually on hand" section — one per line. If you're actually out of something, use "Need this — add to list" on that item instead of editing this list.</div>
         <div class="dd-field"><textarea id="staples-textarea" style="min-height:180px;">${esc(state.staples.join('\n'))}</textarea></div>
         <div class="dd-modal-actions">
           <button class="dd-btn secondary" id="staples-cancel">Cancel</button>
@@ -1444,7 +1432,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
   function shoppingOptions(groups){
     const staples=[];
     Object.entries(groups).forEach(([cat,items])=>Object.values(items).forEach(item=>{
-      if(item.isStaple){const key=cat+'|'+item.name+'|'+item.unit;staples.push({item,key,active:!!state.staplesActive[key]});}
+      if(item.isStaple){const key=groceryItemKey(cat,item);staples.push({item,key,active:groceryFlag(state.staplesActive,cat,item,false)});}
     }));
     return `<details class="shop-options" ${shoppingOptionsOpen?'open':''}>
       <summary>List options &amp; pantry staples</summary>
@@ -1499,7 +1487,7 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
     root.querySelector('#shop-reset-check').addEventListener('click',async()=>{state.checkedGrocery={};state.extraGrocery.forEach(item=>item.checked=false);await saveMeta();renderShoppingMode(root);});
     root.querySelectorAll('[data-need-staple],[data-unstaple]').forEach(el=>el.addEventListener('click',async()=>{
       if(el.hasAttribute('data-need-staple'))state.staplesActive[el.dataset.needStaple]=true;
-      else delete state.staplesActive[el.dataset.unstaple];
+      else state.staplesActive[el.dataset.unstaple]=false;
       await saveMeta();renderShoppingMode(root);
     }));
     root.querySelector('#shop-copy').addEventListener('click',async()=>{
@@ -1533,7 +1521,8 @@ body { background-color:var(--bg); color:var(--ink); font-family:-apple-system,B
         const item = state.extraGrocery.find(x => x.id === el.dataset.key);
         if(item) item.checked = !item.checked;
       } else {
-        state.checkedGrocery[el.dataset.key] = !state.checkedGrocery[el.dataset.key];
+        const row=rows.find(r=>r.type==='recipe'&&r.key===el.dataset.key);
+        if(row)state.checkedGrocery[el.dataset.key] = !row.checked;
       }
       const y=window.scrollY;
       renderShoppingMode(root);
